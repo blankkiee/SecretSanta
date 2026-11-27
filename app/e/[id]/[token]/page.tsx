@@ -35,9 +35,8 @@ export default async function ParticipantPage({
   return (
     <>
       <header className="hero">
-        <span className="emoji" aria-hidden>🎅</span>
+        <span className="eyebrow">{exchange.name}</span>
         <h1>Hi, {me.name}!</h1>
-        <p className="muted">{exchange.name}</p>
         <EventMeta budget={exchange.budget} date={exchange.date} />
       </header>
 

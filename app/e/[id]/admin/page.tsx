@@ -32,9 +32,8 @@ export default async function AdminPage({
   return (
     <>
       <header className="hero">
-        <span className="emoji" aria-hidden>🎄</span>
+        <span className="eyebrow">Organizer page</span>
         <h1>{exchange.name}</h1>
-        <p className="muted">Organizer page</p>
         <EventMeta budget={exchange.budget} date={exchange.date} />
       </header>
 

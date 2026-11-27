@@ -104,7 +104,7 @@ export default function BoxPicker({
   return (
     <div className="stack">
       <div className="card">
-        <h2 className="center">Pick a box 🎁</h2>
+        <h2 className="center">Pick a box</h2>
         <p className="muted center small">
           The name inside is the person you&apos;ll give a gift to. Only you will see it.
           <br />
@@ -149,7 +149,7 @@ export default function BoxPicker({
 
 function Confetti() {
   const pieces = useMemo(() => {
-    const colors = ["#b91c1c", "#15803d", "#d4a017", "#1d4ed8", "#7e22ce", "#f97316"];
+    const colors = ["#de9583", "#a9c3e8", "#f3bb9c", "#f7c7c7", "#9a6870", "#bcd3f0"];
     return Array.from({ length: 40 }, (_, i) => ({
       left: `${Math.random() * 100}%`,
       delay: `${Math.random() * 0.6}s`,
